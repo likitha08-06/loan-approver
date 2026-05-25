@@ -1,0 +1,8 @@
+{
+  "name": "Loan Mate",
+  "description": "Secure and transparent loan solutions in Indian Rupees. Estimate payments, compare loan types, and talk to our intelligent AI support agent.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
